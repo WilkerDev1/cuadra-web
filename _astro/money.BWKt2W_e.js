@@ -1,0 +1,1 @@
+var e=2**53-1;BigInt(e);export{e as t};

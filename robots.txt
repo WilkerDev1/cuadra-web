@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wilkerdev1.github.io/cuadra-web/sitemap.xml
