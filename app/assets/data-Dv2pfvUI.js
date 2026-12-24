@@ -1,0 +1,2 @@
+import{G as e}from"./hooks-B2_ZdDvO.js";var t={template:(t,n)=>e([`templates.export`,t,n.join()],[`workspaces`,`accounts`,`fields`,`field_options`,`saved_views`,`settings`],e=>e.templates.exportFromWorkspace(t,{modules:n})),copies:()=>e([`backup.copies`,void 0],[`settings`,`workspaces`],e=>e.backup.copies())};export{t};
+//# sourceMappingURL=data-Dv2pfvUI.js.map

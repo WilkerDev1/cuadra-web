@@ -1,0 +1,2 @@
+import{G as e}from"./App-CrfVPev9.js";import{WorkspacePanel as t}from"./Workspace-BNTWn7XW.js";import{t as n}from"./react-0ncFyfDz.js";var r=n();function i(){return(0,r.jsx)(e,{first:`space`,children:(0,r.jsx)(t,{})})}export{i as Component};
+//# sourceMappingURL=Index-BYktGSt1.js.map

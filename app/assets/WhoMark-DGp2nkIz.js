@@ -1,0 +1,2 @@
+import{t as e}from"./marks-Bhcqw7Sy.js";import{en as t,v as n}from"./ui-CGS50Csa.js";import{t as r}from"./react-0ncFyfDz.js";var i=r();function a({contactId:r,name:a}){return r===null?(0,i.jsx)(t,{soft:!0,...e(`debt`)}):(0,i.jsx)(n,{id:r,name:a})}export{a as t};
+//# sourceMappingURL=WhoMark-DGp2nkIz.js.map

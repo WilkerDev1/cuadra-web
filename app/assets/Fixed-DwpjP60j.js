@@ -1,0 +1,2 @@
+import{t as e}from"./FixedScreen-D-oniYd-.js";/* empty css                 */import{t}from"./react-0ncFyfDz.js";var n=t();function r(){return(0,n.jsx)(e,{which:`all`})}export{r as Component};
+//# sourceMappingURL=Fixed-DwpjP60j.js.map

@@ -1,0 +1,2 @@
+var e=`terminal`,t=[[/^claude[-_ ]?code/i,`claude_code`],[/^claude/i,`claude`],[/^(chatgpt|openai|codex)/i,`chatgpt`],[/^antigravity/i,`antigravity`],[/^t3/i,`t3code`]],n=e=>t.find(([t])=>t.test(e.trim()))?.[1]??null;function r(e,t){let r=n(e);return r===null?e.trim().replace(/[ /]v?\d+(\.\d+)*\S*$/,``):t(`connections.program.${r}`)}function i(e,t,i,a){let o=i.find(t=>t.id===e);return o===void 0?{id:e??`app`,name:r(t,a)||a(`assistant.someone`),program:n(t)??`other`}:{id:o.id,name:o.name,program:o.program}}export{r as n,i as r,e as t};
+//# sourceMappingURL=who-BDrKKRXy.js.map

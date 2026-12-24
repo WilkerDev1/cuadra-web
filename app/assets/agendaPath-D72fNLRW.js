@@ -1,0 +1,2 @@
+import{n as e}from"./entities-DlSGneCT.js";import{t}from"./links-BKZqigX8.js";function n(n,r){return n.source===`transaction`&&n.transactionId!==null?t({type:`movement`,id:n.transactionId},r):n.source===`card`&&n.toAccountId!==null?t({type:`account`,id:n.toAccountId},r):n.source===`invoice`&&n.invoice!==void 0?e(r,`invoice`,n.invoice.id):n.scheduleId===null?n.debtId===null?null:e(r,`debt`,n.debtId):t({type:`schedule`,id:n.scheduleId,dueDate:n.dueDate},r)}export{n as t};
+//# sourceMappingURL=agendaPath-D72fNLRW.js.map

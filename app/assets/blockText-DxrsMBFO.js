@@ -1,0 +1,2 @@
+import{Hr as e}from"./core-CX3CIqD4.js";import{t}from"./errorMessage-DPUqvyJb.js";var n=(n,r)=>r===`paused`||r===`debt_overpaid`?n(`upcoming.block.${r}`):t(new e(r),n);export{n as t};
+//# sourceMappingURL=blockText-DxrsMBFO.js.map

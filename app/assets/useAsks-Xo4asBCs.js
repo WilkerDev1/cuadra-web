@@ -1,0 +1,2 @@
+import{m as e}from"./collect-DukeCbcg.js";import{N as t,O as n,q as r,y as i}from"./hooks-B2_ZdDvO.js";function a(){let a=t(r.bookCopy(n())).data,{templateId:o}=i(),s=e(`taxes`);return o!==`personal`||s||a!=null}export{a as t};
+//# sourceMappingURL=useAsks-Xo4asBCs.js.map

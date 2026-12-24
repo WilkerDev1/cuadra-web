@@ -1,0 +1,2 @@
+import{r as e}from"./lib-CkMMtj_9.js";import{t}from"./table-2-CPl2qyUG.js";import{c as n}from"./piggy-bank-X8XzFhBw.js";import{Fr as r}from"./ui-CGS50Csa.js";import{t as i}from"./react-0ncFyfDz.js";var a=i(),o=`vista`;function s(){return e()[0].get(o)===`tabla`}function c({icon:i,label:c}){let l=n(),[,u]=e(),d=s();return(0,a.jsx)(r,{icon:d?i:t,label:d?c:l(`upcoming.table`),onClick:()=>u(e=>{let t=new URLSearchParams(e);return d?t.delete(o):t.set(o,`tabla`),t},{replace:!0})})}export{s as n,c as t};
+//# sourceMappingURL=TableView-D3R5tJ1U.js.map

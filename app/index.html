@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; &#39;wasm-unsafe-eval&#39;; worker-src &#39;self&#39; blob:; connect-src &#39;self&#39; ipc: http://ipc.localhost; img-src &#39;self&#39; data: blob:; style-src &#39;self&#39; &#39;unsafe-inline&#39;; font-src &#39;self&#39;; manifest-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Ninguna petición lleva la dirección de la página: puede traer texto compartido (src/app/state/sharedText.ts) -->
+    <meta name="referrer" content="no-referrer" />
+    <meta name="description" content="Cuadra: libreta financiera para tu negocio. Anota lo que entra y lo que sale." />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#eff4ec" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1511" />
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="icon" href="./favicon.svg" sizes="any" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon-180x180.png" />
+    <title>Cuadra</title>
+    <!-- Lo primero que se ve, antes de descargar nada más. LoadingScreen pinta lo mismo en el mismo sitio y toma el relevo.
+         Los colores son los de tokens.css, que aquí aún no ha llegado. -->
+    <style>.boot{color:var(--lightningcss-light,#004d2a)var(--lightningcss-dark,#8dd7a4);--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light dark;background:var(--lightningcss-light,#eff4ec)var(--lightningcss-dark,#0f1511);place-content:center;justify-items:center;gap:24px;display:grid;position:fixed;inset:0}@media (prefers-color-scheme:dark){.boot{--lightningcss-light: ;--lightningcss-dark:initial}}[data-theme=light] .boot{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light}[data-theme=dark] .boot{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark}.boot__name{letter-spacing:-.02em;margin:0;font:700 40px/1 Radio Canada Variable,ui-sans-serif,system-ui,sans-serif}.boot__bar{background:color-mix(in srgb, currentColor 18%, transparent);border-radius:3px;block-size:6px;inline-size:112px;overflow:clip}.boot__bar:before{content:"";border-radius:inherit;background:currentColor;block-size:100%;inline-size:40%;animation:1.1s ease-in-out infinite alternate boot;display:block}@keyframes boot{to{translate:150%}}@media (prefers-reduced-motion:reduce){.boot__bar:before{inline-size:100%}@keyframes boot{0%{opacity:.4}}}</style>
+    <script type="module" crossorigin src="./assets/index-B5WITQhs.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-QQ38H6s1.js">
+    <link rel="modulepreload" crossorigin href="./assets/react-0ncFyfDz.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-CX3CIqD4.js">
+    <link rel="modulepreload" crossorigin href="./assets/piggy-bank-X8XzFhBw.js">
+    <link rel="modulepreload" crossorigin href="./assets/ui-CGS50Csa.js">
+    <link rel="preload" href="./assets/sqlite3-k2cTanUO.wasm" as="fetch" type="application/wasm" crossorigin="">
+    <link rel="preload" href="./assets/db.worker-B9Td8v2i.js" as="fetch" crossorigin="">
+    <link rel="modulepreload" href="./assets/App-CrfVPev9.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/CuadraProvider-HmiFH66U.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/lib-CkMMtj_9.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/hooks-B2_ZdDvO.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/spaceProfile-CXVeBW0i.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/collect-DukeCbcg.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/key-round-EmNm2_RL.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/save-DK0Hhhbz.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/errorMessage-DPUqvyJb.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/links-BKZqigX8.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/txFilterUrl-CkccooYv.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/useAsked-Dyjgaxqu.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/useReversible-D1-Pq4XQ.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/repeat-ChbZfCzf.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/who-BDrKKRXy.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/file-up-BlOSw-rr.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/rows-3-BqVfhY6f.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/notebook-pen-D-C6G5na.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/file-text-CzHjoDWx.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/rotate-cw-DaTmU2dI.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/tags-B-cByuRC.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/breakpoint-BadtU6Tx.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/data-YGjcNxIT.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/period-DWjQLyJ2.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/entities-DlSGneCT.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/calculator-C53CeAoI.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/receipt-CTdogljK.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/user-round-tXsVgBcD.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/blockText-DxrsMBFO.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/dueText-BPb5luUU.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/navigation-ry7HzKGW.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/ProgramMark-Ccp7mL5o.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/words-zWXxo-Ir.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/ruleWords-DFIRKWxB.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/changes-CTSJ7OBb.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/ChangeHistory-Cc2Ij-BI.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/warningText-BqPTS9Bt.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/ProposalCard-U4bs_y5H.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/edit-DCcHPjLw.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/Ink-CSnczAY3.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/undo-2-C0ex-Lsq.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/useUndoGroup-C_vrL7Fx.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/useCuadraMutation-Ds3CBUT_.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/moments-YN67aCQ2.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/categories-BlzqvQgZ.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/marks-Bhcqw7Sy.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/funnel-ChABJiH2.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/Home-TmLOyYLK.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/young-CpYp7h-m.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/start-BdDSvQ9Q.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/useHomeData-C9vjwDcB.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/Payday-DgiOX5SZ.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/Side-CktmM1gd.js" crossorigin="">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <div id="root">
+      <div class="boot" role="status" aria-label="Abriendo Cuadra">
+        <p class="boot__name" aria-hidden="true">Cuadra</p>
+        <div class="boot__bar"></div>
+      </div>
+    </div>
+      <link rel="stylesheet" crossorigin href="./assets/ui-DlBktWpk.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-4PFe2LNu.css">
+  </body>
+</html>

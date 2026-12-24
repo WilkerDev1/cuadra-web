@@ -1,0 +1,2 @@
+import{Lr as e,gn as t}from"./ui-CGS50Csa.js";import{t as n}from"./react-0ncFyfDz.js";var r=n(),i=()=>(0,r.jsx)(t,{children:(0,r.jsx)(e,{label:`Muestra de desarrollo`,value:.6})});export{i as Component};
+//# sourceMappingURL=SampleCard-CyoQmoW8.js.map

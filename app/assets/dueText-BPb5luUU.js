@@ -1,0 +1,2 @@
+import{S as e,u as t}from"./piggy-bank-X8XzFhBw.js";var n=n=>(r,i,a)=>{let o=t(r,i);return o<-30?a(`${n}.was`,{date:e(r,i)}):o<0?a(`${n}.late`,{n:-o}):o===0?a(`${n}.today`):o===1?a(`${n}.tomorrow`):a(`${n}.on`,{date:e(r,i)})},r=n(`contacts.due`),i=(e,t,n)=>e===null?null:r(e,t,n),a=n(`attention.turn`),o=(e,t,n,i)=>(e===`expense`?r:a)(t,n,i);export{o as n,i as t};
+//# sourceMappingURL=dueText-BPb5luUU.js.map

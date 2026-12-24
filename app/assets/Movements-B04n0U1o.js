@@ -1,0 +1,2 @@
+import{n as e}from"./Side-CktmM1gd.js";import{b as t,w as n,y as r}from"./useHomeData-C9vjwDcB.js";import{n as i}from"./data-BAdolNC5.js";/* empty css             */import{t as a}from"./react-0ncFyfDz.js";var o=a();function s({layout:a}){let s=t(),c=r(),l=i(a)?.d;return l===void 0?null:(0,o.jsx)(e,{rows:l.recent,currency:l.currency,today:l.today,accounts:l.accounts,category:c,hrefFor:s.tx,allHref:s.movements(),...a===`narrow`?{layout:`days`,groups:n(l.recent)}:{layout:`flat`,max:6}})}export{s as Component};
+//# sourceMappingURL=Movements-B04n0U1o.js.map

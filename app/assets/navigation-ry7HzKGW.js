@@ -1,0 +1,2 @@
+import{r as e}from"./rolldown-runtime-QQ38H6s1.js";import{i as t}from"./react-0ncFyfDz.js";import{M as n}from"./CuadraProvider-HmiFH66U.js";import{Ur as r}from"./ui-CGS50Csa.js";var i=e(t(),1);function a(){let e=n();return(0,i.useCallback)((t,n)=>{r(),e(t,{viewTransition:!0,...n})},[e])}export{a as t};
+//# sourceMappingURL=navigation-ry7HzKGW.js.map

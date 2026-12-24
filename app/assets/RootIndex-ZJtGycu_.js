@@ -1,0 +1,2 @@
+import{G as e}from"./App-CrfVPev9.js";import{AppearancePanel as t}from"./Appearance-Bj2IClGL.js";import{t as n}from"./react-0ncFyfDz.js";var r=n();function i(){return(0,r.jsx)(e,{first:`appearance`,children:(0,r.jsx)(t,{})})}export{i as Component};
+//# sourceMappingURL=RootIndex-ZJtGycu_.js.map

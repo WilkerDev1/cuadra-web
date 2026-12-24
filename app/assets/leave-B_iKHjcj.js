@@ -1,0 +1,2 @@
+import{A as e,M as t}from"./CuadraProvider-HmiFH66U.js";var n=()=>window.history.state?.idx??0;function r(){let r=t(),i=e().state?.from??n();return{from:i,leave:e=>{let t=()=>void r(e,{replace:!0,viewTransition:!0}),a=n()-i;if(a<=0)return t();window.addEventListener(`popstate`,t,{once:!0}),r(-a)}}}export{r as t};
+//# sourceMappingURL=leave-B_iKHjcj.js.map

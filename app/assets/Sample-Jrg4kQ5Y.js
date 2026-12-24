@@ -1,0 +1,2 @@
+import{Zt as e}from"./ui-CGS50Csa.js";import{t}from"./react-0ncFyfDz.js";var n=t(),r=()=>(0,n.jsx)(e,{message:`Muestra de desarrollo`});export{r as Component};
+//# sourceMappingURL=Sample-Jrg4kQ5Y.js.map

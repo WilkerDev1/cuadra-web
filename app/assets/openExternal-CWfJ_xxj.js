@@ -1,0 +1,2 @@
+import{f as e,y as t}from"./index-B5WITQhs.js";function n(n){if(!e()){window.open(n,`_blank`,`noopener`);return}let{pushToast:r}=t.getState();navigator.clipboard.writeText(n).then(()=>r({message:`common.link.copied`,params:{url:n}}),()=>r({message:`common.link.manual`,params:{url:n}}))}export{n as t};
+//# sourceMappingURL=openExternal-CWfJ_xxj.js.map

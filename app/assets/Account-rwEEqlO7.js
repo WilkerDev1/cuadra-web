@@ -1,0 +1,2 @@
+import{I as e}from"./CuadraProvider-HmiFH66U.js";import{r as t}from"./lib-CkMMtj_9.js";import{a as n}from"./period-DWjQLyJ2.js";import{a as r,t as i}from"./LedgerPane-D9TcZIwb.js";import{u as a}from"./open-8Th8Rjj6.js";import{t as o}from"./react-0ncFyfDz.js";var s=o();function c(){let{accountId:o=``}=e(),[c]=t(),{from:l,to:u}=n();return(0,s.jsx)(r,{book:`ledger`,children:(0,s.jsx)(i,{view:{...a(o,c),from:l,to:u}})})}export{c as Component};
+//# sourceMappingURL=Account-rwEEqlO7.js.map

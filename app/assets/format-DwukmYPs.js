@@ -1,0 +1,2 @@
+import{D as e,g as t}from"./piggy-bank-X8XzFhBw.js";var n=t=>t.charAt(0).toLocaleUpperCase(e())+t.slice(1);function r(e){return n(t(e,{year:!0}))}function i(e){let t=new Date(e),n=String(t.getMonth()+1).padStart(2,`0`),r=String(t.getDate()).padStart(2,`0`);return`${t.getFullYear()}-${n}-${r}`}export{r as n,i as t};
+//# sourceMappingURL=format-DwukmYPs.js.map

@@ -1,0 +1,2 @@
+import{r as e}from"./rolldown-runtime-QQ38H6s1.js";import{i as t}from"./react-0ncFyfDz.js";import{U as n,it as r}from"./CuadraProvider-HmiFH66U.js";var i=e(t(),1);function a(e){let t=(0,i.useContext)(n)?.location.pathname??``;return r(`/e/:wsId/${e}/:id/*`,t)?.params.id??null}export{a as t};
+//# sourceMappingURL=open-DGfleeqM.js.map

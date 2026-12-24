@@ -1,0 +1,2 @@
+import{i as e,n as t}from"./Payday-DgiOX5SZ.js";/* empty css             */import{t as n}from"./react-0ncFyfDz.js";var r=n();function i({layout:n}){let i=e();return n===`narrow`||i==null?null:(0,r.jsx)(t,{payday:i})}export{i as Component};
+//# sourceMappingURL=Payday-DskIjmfQ.js.map
